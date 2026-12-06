@@ -11,6 +11,7 @@ jobs:
   build:
     name: Assemble Debug APK
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -47,8 +48,22 @@ jobs:
           path: app/src/main/jniLibs
           key: aapt2-revanced-v1.1.0-${{ hashFiles('app/build.gradle.kts') }}
 
-      - name: Compile ide-engine & Build Debug APK
-        run: ./gradlew :ide-engine:compileKotlin :app:assembleDebug --stacktrace
+      - name: Compile ide-engine & Build Debug APK (with retry)
+        shell: bash
+        run: |
+          for attempt in 1 2 3; do
+            echo "=== Build attempt $attempt of 3 ==="
+            if ./gradlew :ide-engine:compileKotlin :app:assembleDebug --stacktrace; then
+              echo "Build succeeded on attempt $attempt"
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Build failed. Waiting 30 seconds before retry..."
+              sleep 30
+            fi
+          done
+          echo "Build failed after 3 attempts"
+          exit 1
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4

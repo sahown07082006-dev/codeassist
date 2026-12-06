@@ -4,8 +4,9 @@ pluginManagement {
     includeBuild("build-logic")
     repositories {
         gradlePluginPortal()
-        mavenCentral()
         google()
+        mavenCentral()
+        maven("https://maven-central.storage-download.googleapis.com/maven2")
     }
 }
 
@@ -34,8 +35,9 @@ android {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        mavenCentral()
         google()
+        mavenCentral()
+        maven("https://maven-central.storage-download.googleapis.com/maven2")
         maven("https://redirector.kotlinlang.org/maven/kotlin-ide-plugin-dependencies") {
             content { includeGroup("org.jetbrains.kotlin") }
         }
