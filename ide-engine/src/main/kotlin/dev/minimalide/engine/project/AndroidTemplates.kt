@@ -126,10 +126,10 @@ object AndroidTemplates {
 
         val buildFeaturesBlock = if (template == TemplateKind.JETPACK_COMPOSE) {
             """
-            |    buildFeatures {
-            |        compose = true
-            |    }
-            """.trimMargin() + "\n"
+                buildFeatures {
+                    compose = true
+                }
+            """.trimIndent() + "\n"
         } else ""
 
         val depsBlock = if (deps.isEmpty()) {
