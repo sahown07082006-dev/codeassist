@@ -11,6 +11,15 @@ plugins {
     `java-library`
 }
 
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+kotlin {
+    jvmToolchain(17)
+}
+
 val kotlinForIde: String = libs.versions.kotlinForIde.get()
 val intellijPlatform: String = libs.versions.intellijPlatform.get()
 
