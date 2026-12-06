@@ -266,7 +266,6 @@ object AndroidTemplates {
         write(
             File(rootDir, "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"),
             """
-            <?xml version="1.0" encoding="utf-8"?>
             <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
                 <background android:drawable="@color/ic_launcher_background" />
                 <foreground android:drawable="@drawable/ic_launcher_foreground" />
@@ -277,7 +276,6 @@ object AndroidTemplates {
         write(
             File(rootDir, "app/src/main/res/drawable/ic_launcher_foreground.xml"),
             """
-            <?xml version="1.0" encoding="utf-8"?>
             <vector xmlns:android="http://schemas.android.com/apk/res/android"
                 android:width="108dp"
                 android:height="108dp"
@@ -481,7 +479,7 @@ object AndroidTemplates {
 
                 @Composable
                 fun Greeting(name: String) {
-                    Text(text = "Hello, $name!", style = MaterialTheme.typography.headlineMedium)
+                    Text(text = "Hello, ${'$'}name!", style = MaterialTheme.typography.headlineMedium)
                 }
             """.trimIndent() + "\n"
         }
