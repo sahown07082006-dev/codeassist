@@ -1,6 +1,5 @@
 package dev.minimalide.build
 
-import androidx.compose.ui.graphics.vector.path
 import org.gradle.api.DefaultTask
 import org.gradle.api.GradleException
 import org.gradle.api.file.RegularFileProperty
@@ -66,14 +65,14 @@ abstract class RelocateTypesInJar : DefaultTask() {
 
                     val outName = if (relocateEntryPaths.get()) renames.get().entries
                         .firstOrNull { name.startsWith(it.key) }?.let { it.value + name.removePrefix(it.key) } ?: name
-                    else name
+                        else name
                     out.putNextEntry(ZipEntry(outName).apply { time = FIXED_TIME })
                     out.write(bytes)
                     out.closeEntry()
                 }
             }
         }
-        logger.lifecycle("RelocateTypesInJar: patched $patched class(es) in ${outFile.name} ${renames.get()}")
+        logger.lifecycle("RelocateTypesInJar: patched $patched class(es) in ${outFile.name} for ${renames.get()}")
         if (patched == 0) throw GradleException(
             "RelocateTypesInJar matched no classes for ${renames.get().keys} in ${inputJar.get().asFile.name}."
         )
@@ -81,7 +80,7 @@ abstract class RelocateTypesInJar : DefaultTask() {
 
     private fun relocateClass(orig: ByteArray, mapping: List<Pair<ByteArray, ByteArray>>): ByteArray? {
         fun u2(off: Int) = ((orig[off].toInt() and 0xff) shl 8) or (orig[off + 1].toInt() and 0xff)
-        if (orig.size < 10 || u2(0) != 0xCAFE || u2(2) != 0xBABE) return null
+        if (orig.size < 10 || u2(0) != 0xCAF8.toShort().toInt() || u2(2) != 0xBABE.toShort().toInt()) return null
 
         val cpCount = u2(8)
         val out = ByteArrayOutputStream(orig.size + 64)
