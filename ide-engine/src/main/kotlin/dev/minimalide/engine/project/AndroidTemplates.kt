@@ -98,7 +98,8 @@ object AndroidTemplates {
         write(
             File(rootDir, "gradle.properties"),
             """
-            org.gradle.jvmargs=-Xmx2048m
+            org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g
+            org.gradle.workers.max=2
             android.useAndroidX=true
             android.nonTransitiveRClass=true
             """.trimIndent() + "\n",
@@ -262,7 +263,6 @@ object AndroidTemplates {
             """.trimIndent() + "\n",
         )
 
-        // Adaptive Launcher Icon
         write(
             File(rootDir, "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"),
             """
@@ -489,7 +489,7 @@ object AndroidTemplates {
         write(file, code)
     }
 
-    private fun write(file: File, text: String) {
+    private fun write(file: File, text:String) {
         file.parentFile?.mkdirs()
         file.writeText(text, Charsets.UTF_8)
     }
