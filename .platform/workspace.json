@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "MinimalAndroidIDE",
+      "name": "MinimalAndroidIDE",
+      "root": "",
+      "buildSystem": "gradle-compat",
+      "settings": {},
+      "modules": [
+        {
+          "id": "app",
+          "name": "app",
+          "dir": "app"
+        },
+        {
+          "id": "art-compat",
+          "name": "art-compat",
+          "dir": "art-compat"
+        },
+        {
+          "id": "build-logic",
+          "name": "build-logic",
+          "dir": "build-logic"
+        },
+        {
+          "id": "buildSrc",
+          "name": "buildSrc",
+          "dir": "buildSrc"
+        },
+        {
+          "id": "ide-engine",
+          "name": "ide-engine",
+          "dir": "ide-engine"
+        },
+        {
+          "id": "kotlin-compiler-deps",
+          "name": "kotlin-compiler-deps",
+          "dir": "kotlin-compiler-deps"
+        }
+      ],
+      "libraries": []
+    }
+  ]
+}

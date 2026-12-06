@@ -1,0 +1,12 @@
+version = 2
+
+[module]
+type = "java-lib"
+name = "art-compat"
+languageLevel = "JAVA_8"
+output = "build/classes"
+
+[sourceSets.main]
+scope = "IMPLEMENTATION"
+java = ["src/main/java", "src/main/kotlin"]
+resources = ["src/main/resources"]

@@ -1,0 +1,30 @@
+M	app
+M	art-compat
+M	build-logic
+D	build-logic	lib	com.android.tools.build:gradle-api:9.2.1	COMPILE_ONLY	
+D	build-logic	lib	org.ow2.asm:asm:9.7	COMPILE_ONLY	
+D	build-logic	lib	org.ow2.asm:asm-commons:9.7	COMPILE_ONLY	
+D	build-logic	lib	org.ow2.asm:asm-tree:9.7	COMPILE_ONLY	
+M	buildSrc
+D	buildSrc	lib	org.ow2.asm:asm:9.7	IMPLEMENTATION	
+D	buildSrc	lib	org.ow2.asm:asm-commons:9.7	IMPLEMENTATION	
+M	ide-engine
+D	ide-engine	module	kotlin-compiler-deps	IMPLEMENTATION	
+D	ide-engine	bom	org.junit:junit-bom:5.11.4	TEST_IMPLEMENTATION	
+D	ide-engine	lib	org.eclipse.jdt:org.eclipse.jdt.core:3.40.0	IMPLEMENTATION	
+D	ide-engine	lib	org.eclipse.platform:org.eclipse.core.contenttype:3.9.600	IMPLEMENTATION	
+D	ide-engine	lib	org.eclipse.platform:org.eclipse.core.jobs:3.15.400	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlin:kotlin-metadata-jvm:2.4.20	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlin:compose-compiler-plugin-for-ide:2.4.20-dev-6138	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlin:kotlinx-serialization-compiler-plugin-for-ide:2.4.20-dev-6138	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlin:parcelize-compiler-plugin-for-ide:2.4.20-dev-6138	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0	IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1	IMPLEMENTATION	
+D	ide-engine	lib	org.ow2.asm:asm:9.7	IMPLEMENTATION	
+D	ide-engine	lib	com.android.tools:r8:8.13.19	COMPILE_ONLY	
+D	ide-engine	lib	com.android.tools.build:apksig:8.7.3	COMPILE_ONLY	
+D	ide-engine	lib	org.bouncycastle:bcpkix-jdk18on:1.78.1	COMPILE_ONLY	
+D	ide-engine	lib	org.junit.jupiter:junit-jupiter	TEST_IMPLEMENTATION	
+D	ide-engine	lib	org.junit.platform:junit-platform-launcher	TEST_IMPLEMENTATION	
+D	ide-engine	lib	org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0	TEST_IMPLEMENTATION	
+M	kotlin-compiler-deps

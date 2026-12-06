@@ -1,0 +1,4 @@
+redirector.kotlinlang.org	https://redirector.kotlinlang.org/maven/kotlin-ide-plugin-dependencies
+packages.jetbrains.team	https://packages.jetbrains.team/maven/p/ij/intellij-dependencies
+cache-redirector.jetbrains.com	https://cache-redirector.jetbrains.com/intellij-repository/releases
+maven-central.storage-download.googleapis.com	https://maven-central.storage-download.googleapis.com/maven2

@@ -1,0 +1,10 @@
+app/build.gradle.kts	12266	1796549267590
+art-compat/build.gradle.kts	5701	1796549267530
+build-logic/build.gradle.kts	443	1796549267506
+build.gradle.kts	0	1796549267494
+buildSrc/build.gradle.kts	175	1796549267502
+gradle.properties	155	1796549267498
+gradle/libs.versions.toml	4005	1796549267498
+ide-engine/build.gradle.kts	1537	1796549267546
+kotlin-compiler-deps/build.gradle.kts	10514	1796549267542
+settings.gradle.kts	1940	1796549267494

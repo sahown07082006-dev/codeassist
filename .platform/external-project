@@ -1,0 +1,5 @@
+importer=gradle-compat
+Imported from Gradle. The build files were read statically, not executed, so dependencies and versions are extracted as far as they can be read.
+app: applies convention plugin `dev.minimalide.kotlinc-art` implemented as a Kotlin class; its Android/dependency config could not be read. Configure manually or re-sync after conversion.
+Read a version catalog (gradle/libs.versions.toml).
+Read 1 convention plugin(s) from buildSrc/build-logic.

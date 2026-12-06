@@ -1,0 +1,15 @@
+version = 2
+
+[module]
+type = "java-lib"
+name = "build-logic"
+languageLevel = "JAVA_8"
+output = "build/classes"
+
+[sourceSets.main]
+scope = "IMPLEMENTATION"
+java = ["src/main/java", "src/main/kotlin"]
+resources = ["src/main/resources"]
+
+[dependencies]
+compileOnly = ["com.android.tools.build:gradle-api:9.2.1", "org.ow2.asm:asm:9.7", "org.ow2.asm:asm-commons:9.7", "org.ow2.asm:asm-tree:9.7"]
