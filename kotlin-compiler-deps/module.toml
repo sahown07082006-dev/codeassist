@@ -3,7 +3,7 @@ version = 2
 [module]
 type = "java-lib"
 name = "kotlin-compiler-deps"
-languageLevel = "JAVA_8"
+languageLevel = "JAVA_17"
 output = "build/classes"
 
 [sourceSets.main]

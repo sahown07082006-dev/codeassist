@@ -12,4 +12,5 @@ java = ["src/main/java", "src/main/kotlin"]
 resources = ["src/main/resources"]
 
 [dependencies]
+implementation = ["org.jfrog.buildinfo:build-info-extractor-gradle:6.0.5", "org.jboss.gm:cli:4.0"]
 compileOnly = ["com.android.tools.build:gradle-api:9.2.1", "org.ow2.asm:asm:9.7", "org.ow2.asm:asm-commons:9.7", "org.ow2.asm:asm-tree:9.7"]

@@ -1,0 +1,4 @@
+package dev.minimalide.engine.build
+
+class ResourceMerger {
+}

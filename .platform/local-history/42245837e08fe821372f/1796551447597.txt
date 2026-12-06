@@ -1,0 +1,4 @@
+package dev.minimalide.app.daemon
+
+class BuildDaemonClient {
+}

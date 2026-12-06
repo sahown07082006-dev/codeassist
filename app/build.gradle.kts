@@ -34,7 +34,15 @@ val kotlinStdlibArtifact: Configuration by configurations.creating {
     isCanBeConsumed = false
     isCanBeResolved = true
 }
-dependencies { kotlinStdlibArtifact(libs.kotlin.stdlib) { isTransitive = false } }
+dependencies { kotlinStdlibArtifact(libs.kotlin.stdlib) { isTransitive = false } 
+ implementation("androidx.annotation:annotation:1.11.0")
+ implementation("androidx.compose.animation:animation:1.11.2")
+ implementation("androidx.compose.foundation:foundation:1.11.2")
+ implementation("androidx.compose.material3:material3:1.4.0")
+ implementation("androidx.compose.runtime:runtime:1.11.2")
+ implementation("androidx.compose.ui:ui:1.11.2")
+ implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1")
+}
 
 val bundleKotlinStdlibAsset = tasks.register<Copy>("bundleKotlinStdlibAsset") {
     from(kotlinStdlibArtifact.elements.map { it.single().asFile })

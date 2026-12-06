@@ -1,5 +1,6 @@
 package dev.minimalide.build
 
+import androidx.compose.ui.graphics.vector.path
 import org.gradle.api.DefaultTask
 import org.gradle.api.GradleException
 import org.gradle.api.file.RegularFileProperty
@@ -45,7 +46,7 @@ abstract class RelocateTypesInJar : DefaultTask() {
             require(k.isNotEmpty()) { "rename key must not be empty" }
             k.toByteArray(Charsets.US_ASCII) to v.toByteArray(Charsets.US_ASCII)
         }
-        require(mapping.isNotEmpty()) { "no renames configured for ${this.path}" }
+        require(mapping.isNotEmpty()) { "no renames configured for ${this.toString()}" }
 
         val outFile = outputJar.get().asFile
         outFile.parentFile?.mkdirs()

@@ -1,13 +1,23 @@
 M	app
+D	app	lib	androidx.annotation:annotation:1.11.0	IMPLEMENTATION	
+D	app	lib	androidx.compose.animation:animation:1.11.2	IMPLEMENTATION	
+D	app	lib	androidx.compose.foundation:foundation:1.11.2	IMPLEMENTATION	
+D	app	lib	androidx.compose.material3:material3:1.4.0	IMPLEMENTATION	
+D	app	lib	androidx.compose.runtime:runtime:1.11.2	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui:1.11.2	IMPLEMENTATION	
+D	app	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1	IMPLEMENTATION	
 M	art-compat
 M	build-logic
 D	build-logic	lib	com.android.tools.build:gradle-api:9.2.1	COMPILE_ONLY	
 D	build-logic	lib	org.ow2.asm:asm:9.7	COMPILE_ONLY	
 D	build-logic	lib	org.ow2.asm:asm-commons:9.7	COMPILE_ONLY	
 D	build-logic	lib	org.ow2.asm:asm-tree:9.7	COMPILE_ONLY	
+D	build-logic	lib	org.jfrog.buildinfo:build-info-extractor-gradle:6.0.5	IMPLEMENTATION	
+D	build-logic	lib	org.jboss.gm:cli:4.0	IMPLEMENTATION	
 M	buildSrc
 D	buildSrc	lib	org.ow2.asm:asm:9.7	IMPLEMENTATION	
 D	buildSrc	lib	org.ow2.asm:asm-commons:9.7	IMPLEMENTATION	
+D	buildSrc	lib	org.jfrog.buildinfo:build-info-extractor-gradle:6.0.5	IMPLEMENTATION	
 M	ide-engine
 D	ide-engine	module	kotlin-compiler-deps	IMPLEMENTATION	
 D	ide-engine	bom	org.junit:junit-bom:5.11.4	TEST_IMPLEMENTATION	

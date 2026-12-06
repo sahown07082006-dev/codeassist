@@ -12,4 +12,4 @@ java = ["src/main/java", "src/main/kotlin"]
 resources = ["src/main/resources"]
 
 [dependencies]
-implementation = ["org.ow2.asm:asm:9.7", "org.ow2.asm:asm-commons:9.7"]
+implementation = ["org.ow2.asm:asm:9.7", "org.ow2.asm:asm-commons:9.7", "org.jfrog.buildinfo:build-info-extractor-gradle:6.0.5"]

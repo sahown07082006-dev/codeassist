@@ -15,6 +15,7 @@ import org.objectweb.asm.ClassWriter
 import java.util.zip.ZipEntry
 import java.util.zip.ZipFile
 import java.util.zip.ZipOutputStream
+import org.bouncycastle.oer.its.ieee1609dot2.CertificateId.name
 
 @CacheableTask
 abstract class ArtPatchJarTask : DefaultTask() {
@@ -63,7 +64,7 @@ abstract class ArtPatchJarTask : DefaultTask() {
                 if (!isDirectory) put(relativePath.pathString, file.readBytes())
             }
         }
-        logger.lifecycle("${name}: $rewritten class(es) rewritten, ${shims.asFileTree.files.size} shim class file(s) added")
+        logger.lifecycle("$name: $rewritten class(es) rewritten, ${shims.asFileTree.files.size} shim class file(s) added")
     }
 
     private companion object {

@@ -1,4 +1,4 @@
-package dev.minimalide.build.kotlinc
+package dev.minimalide.build.kotlinc.passes
 
 import org.objectweb.asm.ClassVisitor
 import org.objectweb.asm.MethodVisitor

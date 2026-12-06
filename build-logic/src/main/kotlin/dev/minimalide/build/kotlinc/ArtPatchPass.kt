@@ -1,5 +1,14 @@
 package dev.minimalide.build.kotlinc
 
+import dev.minimalide.build.kotlinc.passes.ClassValueArtPass
+import dev.minimalide.build.kotlinc.passes.EclipseStreamArtPass
+import dev.minimalide.build.kotlinc.passes.EdtHeadlessArtPass
+import dev.minimalide.build.kotlinc.passes.FastJarCleanerArtPass
+import dev.minimalide.build.kotlinc.passes.FastutilInterfaceDispatchArtPass
+import dev.minimalide.build.kotlinc.passes.IntrospectorArtPass
+import dev.minimalide.build.kotlinc.passes.ManagementStubPass
+import dev.minimalide.build.kotlinc.passes.PathUtilSelfLocatePass
+import dev.minimalide.build.kotlinc.passes.R8CollectionArtPass
 import org.objectweb.asm.ClassVisitor
 
 interface ArtPatchPass {
